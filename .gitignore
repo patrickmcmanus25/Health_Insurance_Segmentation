@@ -1,0 +1,9 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.env
+venv/
+# Ignore large data files (optional, uncomment if needed)
+# *.csv
+# Ignore Jupyter checkpoint files
+.ipynb_checkpoints/
